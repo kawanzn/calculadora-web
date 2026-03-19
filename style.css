@@ -3,32 +3,66 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background: #222;
+    background: #1e1e2f;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .calculadora {
-    background: #333;
-    padding: 20px;
-    border-radius: 10px;
+    background: #2b2b3c;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
 }
 
 #display {
     width: 100%;
-    height: 50px;
-    margin-bottom: 10px;
-    font-size: 20px;
+    height: 60px;
+    margin-bottom: 15px;
+    font-size: 26px;
     text-align: right;
-    padding: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #1e1e2f;
+    color: #fff;
 }
 
 .botoes {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, 70px);
+    gap: 10px;
 }
 
 button {
-    height: 50px;
-    font-size: 18px;
-    margin: 5px;
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background: #3a3a4f;
+    color: white;
     cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    background: #50506b;
+}
+
+/* Botões de operação */
+button:nth-child(4n) {
+    background: #ff9500;
+}
+
+button:nth-child(4n):hover {
+    background: #e08900;
+}
+
+/* Botão de igual */
+button:nth-child(15) {
+    background: #00c853;
+}
+
+button:nth-child(15):hover {
+    background: #00a844;
 }
